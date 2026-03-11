@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Testimonials</title>
+
+<style>
+body{
+font-family: Georgia, serif;
+text-align:center;
+margin:0;
+padding:40px;
+color:#2b241d;
+}
+
+.quote{
+max-width:700px;
+margin:auto;
+font-size:20px;
+line-height:1.7;
+font-style:italic;
+}
+
+.author{
+margin-top:15px;
+font-size:14px;
+letter-spacing:1px;
+}
+
+.slide{
+display:none;
+}
+
+.active{
+display:block;
+}
+</style>
+
+</head>
+
+<body>
+
+<h3>Words from people I've worked with</h3>
+
+<div class="slide active">
+<p class="quote">
+“I really enjoyed the shoot, you made the whole experience feel super relaxed and natural, which I really appreciated. You gave just the right amount of direction while still letting me feel like myself. The final photos turned out beautifully.”
+</p>
+<p class="author">— Nakshatra</p>
+</div>
+
+<div class="slide">
+<p class="quote">
+“I got the chance to work with Ruban on a shoot, and it was such a great experience. His ideas are super creative and different from the usual, which made the whole thing really exciting. He made sure the entire shoot was comfortable and effortless.”
+</p>
+<p class="author">— Raveena</p>
+</div>
+
+<div class="slide">
+<p class="quote">
+“Ruban was super easy to work with and really friendly from the start. He had a clear idea of what he wanted in each shot and guided us well while making sure everyone was comfortable.”
+</p>
+<p class="author">— Adhith</p>
+</div>
+
+<script>
+let slideIndex=0;
+const slides=document.querySelectorAll(".slide");
+
+function showSlides(){
+slides.forEach(s=>s.style.display="none");
+slideIndex++;
+if(slideIndex>slides.length){slideIndex=1}
+slides[slideIndex-1].style.display="block";
+setTimeout(showSlides,4000);
+}
+
+showSlides();
+</script>
+
+</body>
+</html>
